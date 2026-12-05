@@ -4,7 +4,7 @@
     "runtime-version": "26.08",
     "sdk": "org.freedesktop.Sdk",
     "sdk-extensions": [
-        "org.freedesktop.Sdk.Extension.openjdk21"
+        "org.freedesktop.Sdk.Extension.openjdk25"
     ],
     "rename-desktop-file": "lightzone.desktop",
     "rename-icon": "lightzone",
@@ -28,7 +28,7 @@
             "name": "openjdk",
             "buildsystem": "simple",
             "build-commands": [
-                "/usr/lib/sdk/openjdk21/install.sh"
+                "/usr/lib/sdk/openjdk25/install.sh"
             ]
         },
         {
@@ -79,7 +79,7 @@
                     "//":  "used only for database",
                     "dest": "lensfun-git",
                     "url": "https://github.com/lensfun/lensfun.git",
-                    "commit": "fcbfbf38e5c297fc5595705c2e61ff5b3eaeb9d9"
+                    "commit": "52cf1a7b0e82e07e0ecaa3391ee5106a6dd1ee54"
                 }
             ]
         },
@@ -140,8 +140,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/ktgw0316/LightZone.git",
-                    "tag": "v5.0.3",
-                    "commit": "416f3a5087ee849b0f089d074b288c06c3ab359a"
+                    "tag": "v5.1.1",
+                    "commit": "4e8eeb4f41a4803e91bee7d258ab4cf298bfebbe"
                 },
                 {
                     "type": "patch",
